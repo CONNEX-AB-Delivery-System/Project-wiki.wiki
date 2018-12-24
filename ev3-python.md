@@ -2,6 +2,10 @@
 
 [github/ev3dev-lang-python](https://github.com/ev3dev/ev3dev-lang-python)
 
+# ev3dev python tutorials
+
+https://sites.google.com/site/ev3python/learn_ev3_python/using-motors
+
 # other stuff, issues, etc.
 
 https://github.com/ev3dev/ev3dev-lang-python-demo/blob/stretch/robots/TRACK3R/TRACK3R.py
