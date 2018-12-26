@@ -21,3 +21,4 @@ https://github.com/ev3dev/ev3-kernel/commit/0bb5e72135f8abf789db5d061a78a26f6281
 
 [github/lego-linux-drivers](https://github.com/ev3dev/lego-linux-drivers/tree/ev3dev-jessie)
 
+https://github.com/ev3dev/ev3dev/issues/1098
